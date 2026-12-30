@@ -1,0 +1,6 @@
+{
+  "name": "AGENT HQ",
+  "description": "Interactive 3D AI Agent Workforce Dashboard and multi-agent task orchestration platform powered by Coarena AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

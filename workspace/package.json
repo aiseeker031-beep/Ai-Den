@@ -1,0 +1,11 @@
+{
+  "name": "agent-hq-sample-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "node -e \"import('./src/auth.mjs').then(() => console.log('Lint OK: syntax and exports valid'))\"",
+    "test": "node --test tests/auth.test.mjs",
+    "build": "node -e \"import('node:fs').then(fs => { fs.mkdirSync('dist', { recursive: true }); fs.copyFileSync('src/auth.mjs', 'dist/auth.mjs'); console.log('Build OK: dist/auth.mjs emitted'); })\""
+  }
+}
